@@ -1,0 +1,31 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files
+*.csv
+*.zip
+*.gz
+*.7z
+*.parquet
+
+# Output folders
+outputs/
+data/
+raw_data/
+processed_data/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.csv
+!Trade_Sample_All_Columns.csv
+.codex/
+Lecture/
+.codex
+.codex/
