@@ -1,31 +1,40 @@
-# Python virtual environment
+# Python environments and caches
 .venv/
 venv/
-
-# Python cache
 __pycache__/
 *.pyc
+
+# Jupyter local state
 .ipynb_checkpoints/
 
-# Large data files
+# Raw data and large source files
 *.csv
 *.zip
 *.gz
 *.7z
 *.parquet
-
-# Output folders
-outputs/
 data/
 raw_data/
 processed_data/
 
-# OS / editor
-.DS_Store
-.vscode/
-*.csv
-!Trade_Sample_All_Columns.csv
-.codex/
+# Keep portfolio visual outputs, but ignore generated data/geography outputs
+outputs/*
+!outputs/*.png
+!outputs/*.html
+
+# Course/demo/reference material kept locally
+CSI500_module2_Park.ipynb
+trade.ipynb
+demo_to_project_mapping.md
 Lecture/
+
+# Local editor/assistant metadata
 .codex
 .codex/
+.agents/
+.vscode/
+*:Zone.Identifier
+
+# OS files
+.DS_Store
+Thumbs.db

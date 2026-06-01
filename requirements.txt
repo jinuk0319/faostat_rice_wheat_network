@@ -1,0 +1,9 @@
+numpy
+pandas
+networkx
+matplotlib
+plotly
+geopandas
+powerlaw
+ipython
+jupyter
