@@ -6,6 +6,8 @@ This project analyzes global rice and wheat trade as directed, weighted networks
 
 The main analysis is in `faostat_rice_wheat_network.ipynb`.
 
+If GitHub has trouble rendering the notebook preview, the same notebook code is also available as a plain Python script in `faostat_rice_wheat_network.py`.
+
 ## Research Question
 
 How do global rice and wheat trade networks differ in structure, connectivity, centrality, and geographic flow patterns over time?
